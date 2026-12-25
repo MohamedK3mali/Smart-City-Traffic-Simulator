@@ -1,0 +1,630 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="75" height="56" tilewidth="32" tileheight="32" infinite="0" nextlayerid="7" nextobjectid="121">
+ <imagelayer id="2" name="Image Layer 1" locked="1">
+  <image source="City.jpg" width="2400" height="1792"/>
+ </imagelayer>
+ <objectgroup color="#ffff00" id="3" name="Intersections" locked="1">
+  <object id="1" name="I-1" x="411.333" y="379.333">
+   <properties>
+    <property name="radius" type="float" value="65"/>
+    <property name="type" value="roundabout"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="13" name="I-7" x="411.333" y="1474.33">
+   <properties>
+    <property name="radius" type="float" value="65"/>
+    <property name="type" value="roundabout"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="14" name="I-2" x="913.75" y="378.5">
+   <properties>
+    <property name="type" value="normal"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="15" name="I-3" x="1729.11" y="379.197">
+   <properties>
+    <property name="type" value="normal"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="16" name="I-4" x="414.167" y="921.917">
+   <properties>
+    <property name="type" value="normal"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="17" name="I-5" x="918.667" y="919.583">
+   <properties>
+    <property name="type" value="normal"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="18" name="I-6" x="1725.33" y="920.667">
+   <properties>
+    <property name="type" value="normal"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="19" name="I-8" x="915.75" y="1471.5">
+   <properties>
+    <property name="type" value="normal"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="20" name="I-9" x="1728" y="1472">
+   <properties>
+    <property name="type" value="normal"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup color="#0000ff" id="6" name="Spawns" locked="1">
+  <object id="99" name="I-1-S-1" x="392.182" y="4.9697">
+   <properties>
+    <property name="next_intersection" value="I-1"/>
+    <property name="type" value="car"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="101" name="I-2-S-1" x="893.818" y="5.57576">
+   <properties>
+    <property name="next_intersection" value="I-2"/>
+    <property name="type" value="car"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="102" name="I-3-S-1" x="1683.45" y="6.60606">
+   <properties>
+    <property name="next_intersection" value="I-3"/>
+    <property name="type" value="car"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="103" name="I-3-S-2" x="2394.73" y="355.758">
+   <properties>
+    <property name="next_intersection" value="I-3"/>
+    <property name="type" value="car"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="104" name="I-6-S-2" x="2386.67" y="872.667">
+   <properties>
+    <property name="next_intersection" value="I-6"/>
+    <property name="type" value="car"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="109" name="I-9-S-2" x="2382.36" y="1451.03">
+   <properties>
+    <property name="next_intersection" value="I-9"/>
+    <property name="type" value="car"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="114" name="I-7-S-3" x="434.606" y="1791.45">
+   <properties>
+    <property name="next_intersection" value="I-7"/>
+    <property name="type" value="car"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="115" name="I-1-S-1" x="5.33333" y="393.333">
+   <properties>
+    <property name="next_intersection" value="I-1"/>
+    <property name="type" value="car"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="116" name="I-4-S-4" x="3.81818" y="953.333">
+   <properties>
+    <property name="next_intersection" value="I-4"/>
+    <property name="type" value="car"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="117" name="I-7-S-4" x="3.69697" y="1489.88">
+   <properties>
+    <property name="next_intersection" value="I-7"/>
+    <property name="type" value="car"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="118" name="Tow-Spawn" x="1179.64" y="827.727">
+   <properties>
+    <property name="left_road" value="I-6-N-4"/>
+    <property name="right_road" value="I-5-N-2"/>
+    <property name="type" value="tow"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="119" name="I-9-S-3" x="1762.3" y="1790.79">
+   <properties>
+    <property name="next_intersection" value="I-9"/>
+    <property name="type" value="car"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="120" name="I-8-S-3" x="932.939" y="1789.09">
+   <properties>
+    <property name="next_intersection" value="I-8"/>
+    <property name="type" value="car"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup color="#00aa00" id="4" name="Inputs" locked="1">
+  <object id="22" name="I-1-N-1" x="435.333" y="259.833">
+   <properties>
+    <property name="intersection" value="I-1"/>
+    <property name="target" value="I-1-N-1-O-1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="26" name="I-1-N-2" x="532.5" y="397.333">
+   <properties>
+    <property name="intersection" value="I-1"/>
+    <property name="target" value="I-1-N-2-O-2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="27" name="I-1-N-3" x="391.167" y="506.833">
+   <properties>
+    <property name="intersection" value="I-1"/>
+    <property name="target" value="I-1-N-3-O-3"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="28" name="I-1-N-4" x="285.5" y="361.333">
+   <properties>
+    <property name="intersection" value="I-1"/>
+    <property name="target" value="I-1-N-4-O-4"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="29" name="I-2-N-1" x="930.667" y="287.333">
+   <properties>
+    <property name="intersection" value="I-2"/>
+    <property name="target" value="I-2-N-1-O-1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="30" name="I-2-N-2" x="1002" y="396.667">
+   <properties>
+    <property name="intersection" value="I-2"/>
+    <property name="target" value="I-2-N-2-O-2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="31" name="I-2-N-3" x="893.167" y="470.833">
+   <properties>
+    <property name="intersection" value="I-2"/>
+    <property name="target" value="I-2-N-3-O-3"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="32" name="I-2-N-4" x="813.167" y="364">
+   <properties>
+    <property name="intersection" value="I-2"/>
+    <property name="target" value="I-2-N-4-O-4"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="33" name="I-3-N-1" x="1761.5" y="271">
+   <properties>
+    <property name="intersection" value="I-3"/>
+    <property name="target" value="I-3-N-1-O-1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="34" name="I-3-N-2" x="1847.83" y="401.167">
+   <properties>
+    <property name="intersection" value="I-3"/>
+    <property name="target" value="I-3-N-2-O-2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="35" name="I-3-N-3" x="1686.67" y="485.5">
+   <properties>
+    <property name="intersection" value="I-3"/>
+    <property name="target" value="I-3-N-3-O-3"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="36" name="I-3-N-4" x="1588" y="362">
+   <properties>
+    <property name="intersection" value="I-3"/>
+    <property name="target" value="I-3-N-4-O-4"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="37" name="I-4-N-1" x="431.334" y="794.667">
+   <properties>
+    <property name="intersection" value="I-4"/>
+    <property name="target" value="I-4-N-1-O-1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="38" name="I-4-N-2" x="517.334" y="952.667">
+   <properties>
+    <property name="intersection" value="I-4"/>
+    <property name="target" value="I-4-N-2-O-2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="39" name="I-4-N-3" x="392" y="1033.33">
+   <properties>
+    <property name="intersection" value="I-4"/>
+    <property name="target" value="I-4-N-3-O-3"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="40" name="I-4-N-4" x="302" y="880.667">
+   <properties>
+    <property name="intersection" value="I-4"/>
+    <property name="target" value="I-4-N-4-O-4"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="41" name="I-5-N-1" x="937.334" y="791.334">
+   <properties>
+    <property name="intersection" value="I-5"/>
+    <property name="target" value="I-5-N-1-O-1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="42" name="I-5-N-2" x="1004" y="956.666">
+   <properties>
+    <property name="intersection" value="I-5"/>
+    <property name="target" value="I-5-N-2-O-2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="43" name="I-5-N-3" x="894.667" y="1039.33">
+   <properties>
+    <property name="intersection" value="I-5"/>
+    <property name="target" value="I-5-N-3-O-3"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="44" name="I-5-N-4" x="820.667" y="882.667">
+   <properties>
+    <property name="intersection" value="I-5"/>
+    <property name="target" value="I-5-N-4-O-4"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="45" name="I-6-N-1" x="1759.33" y="794.667">
+   <properties>
+    <property name="intersection" value="I-6"/>
+    <property name="target" value="I-6-N-1-O-1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="47" name="I-6-N-2" x="1839.33" y="953.333">
+   <properties>
+    <property name="intersection" value="I-6"/>
+    <property name="target" value="I-6-N-2-O-2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="48" name="I-6-N-3" x="1684" y="1038.67">
+   <properties>
+    <property name="intersection" value="I-6"/>
+    <property name="target" value="I-6-N-3-O-3"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="49" name="I-6-N-4" x="1598" y="887.333">
+   <properties>
+    <property name="intersection" value="I-6"/>
+    <property name="target" value="I-6-N-4-O-4"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="50" name="I-7-N-1" x="432" y="1331">
+   <properties>
+    <property name="intersection" value="I-7"/>
+    <property name="target" value="I-7-N-1-O-1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="51" name="I-7-N-2" x="547.333" y="1496.33">
+   <properties>
+    <property name="intersection" value="I-7"/>
+    <property name="target" value="I-7-N-2-O-2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="52" name="I-7-N-3" x="394" y="1607">
+   <properties>
+    <property name="intersection" value="I-7"/>
+    <property name="target" value="I-7-N-3-O-3"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="53" name="I-7-N-4" x="280.667" y="1458.67">
+   <properties>
+    <property name="intersection" value="I-7"/>
+    <property name="target" value="I-7-N-4-O-4"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="54" name="I-8-N-1" x="934.666" y="1381.67">
+   <properties>
+    <property name="intersection" value="I-8"/>
+    <property name="target" value="I-8-N-1-O-1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="55" name="I-8-N-2" x="998.333" y="1497">
+   <properties>
+    <property name="intersection" value="I-8"/>
+    <property name="target" value="I-8-N-2-O-2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="56" name="I-8-N-3" x="897" y="1562.67">
+   <properties>
+    <property name="intersection" value="I-8"/>
+    <property name="target" value="I-8-N-3-O-3"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="57" name="I-8-N-4" x="825" y="1456.66">
+   <properties>
+    <property name="intersection" value="I-8"/>
+    <property name="target" value="I-8-N-4-O-4"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="58" name="I-9-N-1" x="1760" y="1368.66">
+   <properties>
+    <property name="intersection" value="I-9"/>
+    <property name="target" value="I-9-N-1-O-1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="59" name="I-9-N-2" x="1840.66" y="1492.66">
+   <properties>
+    <property name="intersection" value="I-9"/>
+    <property name="target" value="I-9-N-2-O-2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="60" name="I-9-N-3" x="1684.33" y="1567.67">
+   <properties>
+    <property name="intersection" value="I-9"/>
+    <property name="target" value="I-9-N-3-O-3"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="61" name="I-9-N-4" x="1592.34" y="1454.67">
+   <properties>
+    <property name="intersection" value="I-9"/>
+    <property name="target" value="I-9-N-4-O-4"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup color="#ff0000" id="5" name="Outputs" locked="1">
+  <object id="62" name="I-1-N-1-O-1" x="434.727" y="5.95455">
+   <properties>
+    <property name="next_intersection" value="exit"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="63" name="I-1-N-2-O-2" x="817.5" y="401.5">
+   <properties>
+    <property name="next_intersection" value="I-2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="64" name="I-1-N-3-O-3" x="390.333" y="794">
+   <properties>
+    <property name="next_intersection" value="I-4"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="65" name="I-1-N-4-O-4" x="4.81818" y="357.849">
+   <properties>
+    <property name="next_intersection" value="exit"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="66" name="I-2-N-1-O-1" x="934.045" y="6.72727">
+   <properties>
+    <property name="next_intersection" value="exit"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="67" name="I-2-N-2-O-2" x="1587" y="401">
+   <properties>
+    <property name="next_intersection" value="I-3"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="68" name="I-2-N-3-O-3" x="892" y="792.333">
+   <properties>
+    <property name="next_intersection" value="I-5"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="69" name="I-2-N-4-O-4" x="532.667" y="359.667">
+   <properties>
+    <property name="next_intersection" value="I-1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="70" name="I-3-N-1-O-1" x="1759.55" y="6.40909">
+   <properties>
+    <property name="next_intersection" value="exit"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="71" name="I-3-N-2-O-2" x="2394.45" y="399.909">
+   <properties>
+    <property name="next_intersection" value="exit"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="72" name="I-3-N-3-O-3" x="1682" y="794.333">
+   <properties>
+    <property name="next_intersection" value="I-6"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="73" name="I-3-N-4-O-4" x="1001.67" y="356.333">
+   <properties>
+    <property name="next_intersection" value="I-2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="74" name="I-4-N-1-O-1" x="432" y="504">
+   <properties>
+    <property name="next_intersection" value="I-1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="75" name="I-4-N-2-O-2" x="819.333" y="957.667">
+   <properties>
+    <property name="next_intersection" value="I-5"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="76" name="I-4-N-3-O-3" x="392" y="1332">
+   <properties>
+    <property name="next_intersection" value="I-7"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="77" name="I-4-N-4-O-4" x="2" y="880">
+   <properties>
+    <property name="next_intersection" value="exit"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="79" name="I-5-N-1-O-1" x="937.667" y="468.667">
+   <properties>
+    <property name="next_intersection" value="I-2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="80" name="I-5-N-2-O-2" x="1598.33" y="955.667">
+   <properties>
+    <property name="next_intersection" value="I-6"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="81" name="I-5-N-3-O-3" x="893.667" y="1383">
+   <properties>
+    <property name="next_intersection" value="I-8"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="82" name="I-5-N-4-O-4" x="519.333" y="882.667">
+   <properties>
+    <property name="next_intersection" value="I-4"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="83" name="I-6-N-1-O-1" x="1761.33" y="485.667">
+   <properties>
+    <property name="next_intersection" value="I-3"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="84" name="I-6-N-2-O-2" x="2395.22" y="958.727">
+   <properties>
+    <property name="next_intersection" value="exit"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="85" name="I-7-N-1-O-1" x="435.334" y="1034.67">
+   <properties>
+    <property name="next_intersection" value="I-4"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="86" name="I-7-N-2-O-2" x="827" y="1496">
+   <properties>
+    <property name="next_intersection" value="I-8"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="87" name="I-7-N-3-O-3" x="392.667" y="1791.88">
+   <properties>
+    <property name="next_intersection" value="exit"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="88" name="I-7-N-4-O-4" x="3.33333" y="1451.45">
+   <properties>
+    <property name="next_intersection" value="exit"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="89" name="I-8-N-1-O-1" x="935.334" y="1038.67">
+   <properties>
+    <property name="next_intersection" value="I-5"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="90" name="I-8-N-2-O-2" x="1592" y="1494">
+   <properties>
+    <property name="next_intersection" value="I-9"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="91" name="I-8-N-3-O-3" x="895.849" y="1788.91">
+   <properties>
+    <property name="next_intersection" value="exit"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="92" name="I-8-N-4-O-4" x="547.666" y="1458">
+   <properties>
+    <property name="next_intersection" value="I-7"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="93" name="I-9-N-1-O-1" x="1764" y="1035.34">
+   <properties>
+    <property name="next_intersection" value="I-6"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="94" name="I-9-N-2-O-2" x="2381.82" y="1496.12">
+   <properties>
+    <property name="next_intersection" value="exit"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="95" name="I-9-N-3-O-3" x="1685.45" y="1789.55">
+   <properties>
+    <property name="next_intersection" value="exit"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="96" name="I-9-N-4-O-4" x="999.583" y="1453.75">
+   <properties>
+    <property name="next_intersection" value="I-8"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="97" name="I-6-N-4-O-4" x="1009.92" y="883.583">
+   <properties>
+    <property name="next_intersection" value="I-5"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="98" name="I-6-N-3-O-3" x="1683.45" y="1367.27">
+   <properties>
+    <property name="next_intersection" value="I-9"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+</map>
