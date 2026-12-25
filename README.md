@@ -7,7 +7,9 @@ A Python-based Smart City Traffic Simulator designed to simulate urban traffic s
 This project simulates a smart city environment where vehicles move through a road network while traffic lights manage vehicle flow and help reduce congestion.
 
 The simulator provides a graphical interface to visualize traffic movement and monitor traffic conditions.
+## 📸 Project Screenshot
 
+![Smart City Traffic Simulator](Screenshot_2026-12-25_142044.webp)
 ## ✨ Features
 
 - Real-time traffic simulation.
